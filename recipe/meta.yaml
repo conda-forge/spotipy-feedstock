@@ -1,13 +1,13 @@
 {% set name = "spotipy" %}
-{% set version = "2.26.0" %}
+{% set version = "2.26.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: df6a25d8209072efa8cea165608ee644884e3804f8762b6d8e06ca1a5c7f8a63
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: e35b423ac1b60d0e47a5ed83d89d8f6f76c48dbc8c3b8ca7781dbc1624434c94
 
 build:
   noarch: python
